@@ -48,6 +48,18 @@
     - "v0.1.0"
     - "v0.2.0"
 
+- module: github.com/grafana/xk6-kerberos
+  description: Kerberos authentication support for k6
+  tier: official
+  imports:
+    - k6/x/kerberos
+  versions:
+    - "v0.4.0"
+    - "v0.5.0"
+    - "v0.5.1"
+    - "v0.5.2"
+    - "v0.5.3"
+
 - module: github.com/grafana/xk6-mqtt
   description: MQTT protocol support for k6
   tier: official

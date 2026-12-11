@@ -50,6 +50,15 @@
     - v0.3.4
     - v0.3.5
 
+- module: github.com/grafana/xk6-kafka
+  description: Load test Apache Kafka. Includes support for Avro messages.
+  tier: official
+  imports:
+    - k6/x/kafka
+  versions:
+    - v0.1.0
+    - v0.1.1
+
 - module: github.com/grafana/xk6-mqtt
   description: MQTT protocol support for k6
   tier: official

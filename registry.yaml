@@ -146,6 +146,16 @@
   versions:
     - "v0.2.0"
 
+- module: github.com/grafana/xk6-tls
+  description: TLS certificates validation and inspection
+  tier: official
+  imports:
+    - k6/x/tls
+  versions:
+    - "v0.1.0"
+    - "v0.2.0"
+    - "v0.2.1"
+
 # Community extensions
 
 - module: github.com/grafana/xk6-client-prometheus-remote
@@ -223,14 +233,6 @@
   versions:
     - "v0.1.10"
     - "v0.1.11"
-
-- module: github.com/grafana/xk6-tls
-  description: TLS certificates validation and inspection
-  tier: community
-  imports:
-    - k6/x/tls
-  versions:
-    - "v0.1.0"
 
 - module: github.com/tango-tango/xk6-msgpack
   description: k6 MessagePack extension

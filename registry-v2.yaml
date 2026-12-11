@@ -192,6 +192,17 @@
     - v0.3.0
     - v0.3.1
 
+- module: github.com/grafana/xk6-tls
+  description: TLS certificates validation and inspection
+  tier: official
+  imports:
+    - k6/x/tls
+  versions:
+    - v0.3.0
+    - v0.3.1
+    - v0.3.2
+    - v0.3.3
+
 - module: github.com/grafana/mcp-k6
   description: An MCP server for k6 for AI agents
   tier: official

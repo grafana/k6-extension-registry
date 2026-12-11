@@ -119,6 +119,19 @@
     - v0.3.2
     - v0.3.3
 
+- module: github.com/grafana/xk6-sql-driver-sqlserver
+  description: xk6-sql driver extension for Microsoft SQL Server database support
+  tier: official
+  imports:
+    - k6/x/sql/driver/sqlserver
+  versions:
+    - v0.2.0
+    - v0.2.1
+    - v0.3.0
+    - v0.3.1
+    - v0.3.2
+    - v0.3.3
+
 - module: github.com/grafana/xk6-ssh
   description: Use SSH connections in your tests
   tier: official

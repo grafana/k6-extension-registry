@@ -97,6 +97,16 @@
     - "v0.1.0"
     - "v0.1.1"
 
+- module: github.com/grafana/xk6-sql-driver-sqlserver
+  description: xk6-sql driver extension for Microsoft SQL Server database support
+  tier: official
+  imports:
+    - k6/x/sql/driver/sqlserver
+  versions:
+    - "v0.1.0"
+    - "v0.1.1"
+    - "v0.1.2"
+
 - module: github.com/grafana/xk6-ssh
   description: Use SSH connections in your tests
   tier: official
@@ -201,15 +211,6 @@
   tier: community
   imports:
     - k6/x/sql/driver/clickhouse
-  versions:
-    - "v0.1.0"
-    - "v0.1.1"
-
-- module: github.com/grafana/xk6-sql-driver-sqlserver
-  description: xk6-sql driver extension for Microsoft SQL Server database support
-  tier: community
-  imports:
-    - k6/x/sql/driver/sqlserver
   versions:
     - "v0.1.0"
     - "v0.1.1"

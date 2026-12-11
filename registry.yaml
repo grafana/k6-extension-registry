@@ -247,3 +247,11 @@
   versions:
     - "v1.0.0"
     - "v1.0.1"
+
+- module: github.com/MaxoPerf/xk6-maxoperf-llm
+  description: Load test LLM streaming APIs (OpenAI-compatible and Anthropic) with time to first token and token rates
+  tier: community
+  imports:
+    - k6/x/maxoperf-llm
+  versions:
+    - "v0.1.0"

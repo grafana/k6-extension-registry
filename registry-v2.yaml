@@ -208,3 +208,11 @@
   versions:
     - v0.3.0
     - v0.4.0
+
+- module: github.com/stanimirivanov/xk6-soap
+  description: Build and inspect SOAP 1.1 and 1.2 messages with WS-Security in k6 tests.
+  tier: community
+  imports:
+    - k6/x/soap
+  versions:
+    - v0.1.2

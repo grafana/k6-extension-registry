@@ -178,15 +178,6 @@
   versions:
     - "v0.10.3"
 
-- module: github.com/grafana/xk6-loki
-  description: Test Grafana Loki log ingestion endpoints
-  tier: community
-  imports:
-    - k6/x/loki
-  versions:
-    - "v1.0.0"
-    - "v1.0.1"
-
 - module: github.com/grafana/xk6-sql-driver-azuresql
   description: xk6-sql driver extension for Microsoft Azure SQL database support
   tier: community

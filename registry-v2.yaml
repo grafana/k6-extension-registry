@@ -50,6 +50,15 @@
     - v0.3.4
     - v0.3.5
 
+- module: github.com/grafana/xk6-kafka
+  description: Load test Apache Kafka. Includes support for Avro messages.
+  tier: official
+  imports:
+    - k6/x/kafka
+  versions:
+    - v0.1.0
+    - v0.1.1
+
 - module: github.com/grafana/xk6-mqtt
   description: MQTT protocol support for k6
   tier: official
@@ -105,6 +114,19 @@
     - k6/x/sql/driver/postgres
   versions:
     - v0.2.0
+    - v0.3.0
+    - v0.3.1
+    - v0.3.2
+    - v0.3.3
+
+- module: github.com/grafana/xk6-sql-driver-sqlserver
+  description: xk6-sql driver extension for Microsoft SQL Server database support
+  tier: official
+  imports:
+    - k6/x/sql/driver/sqlserver
+  versions:
+    - v0.2.0
+    - v0.2.1
     - v0.3.0
     - v0.3.1
     - v0.3.2
@@ -169,6 +191,17 @@
   versions:
     - v0.3.0
     - v0.3.1
+
+- module: github.com/grafana/xk6-tls
+  description: TLS certificates validation and inspection
+  tier: official
+  imports:
+    - k6/x/tls
+  versions:
+    - v0.3.0
+    - v0.3.1
+    - v0.3.2
+    - v0.3.3
 
 - module: github.com/grafana/mcp-k6
   description: An MCP server for k6 for AI agents

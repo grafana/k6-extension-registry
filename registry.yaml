@@ -48,6 +48,18 @@
     - "v0.1.0"
     - "v0.2.0"
 
+- module: github.com/grafana/xk6-kerberos
+  description: Kerberos authentication support for k6
+  tier: official
+  imports:
+    - k6/x/kerberos
+  versions:
+    - "v0.4.0"
+    - "v0.5.0"
+    - "v0.5.1"
+    - "v0.5.2"
+    - "v0.5.3"
+
 - module: github.com/grafana/xk6-mqtt
   description: MQTT protocol support for k6
   tier: official
@@ -97,6 +109,16 @@
     - "v0.1.0"
     - "v0.1.1"
 
+- module: github.com/grafana/xk6-sql-driver-sqlserver
+  description: xk6-sql driver extension for Microsoft SQL Server database support
+  tier: official
+  imports:
+    - k6/x/sql/driver/sqlserver
+  versions:
+    - "v0.1.0"
+    - "v0.1.1"
+    - "v0.1.2"
+
 - module: github.com/grafana/xk6-ssh
   description: Use SSH connections in your tests
   tier: official
@@ -136,6 +158,16 @@
   versions:
     - "v0.2.0"
 
+- module: github.com/grafana/xk6-tls
+  description: TLS certificates validation and inspection
+  tier: official
+  imports:
+    - k6/x/tls
+  versions:
+    - "v0.1.0"
+    - "v0.2.0"
+    - "v0.2.1"
+
 # Community extensions
 
 - module: github.com/grafana/xk6-client-tracing
@@ -162,24 +194,6 @@
   versions:
     - "v1.0.0"
 
-- module: github.com/grafana/xk6-loki
-  description: Test Grafana Loki log ingestion endpoints
-  tier: community
-  imports:
-    - k6/x/loki
-  versions:
-    - "v1.0.0"
-    - "v1.0.1"
-
-- module: github.com/grafana/xk6-sql-driver-sqlserver
-  description: xk6-sql driver extension for Microsoft SQL Server database support
-  tier: community
-  imports:
-    - k6/x/sql/driver/sqlserver
-  versions:
-    - "v0.1.0"
-    - "v0.1.1"
-
 - module: github.com/phymbert/xk6-sse
   description: Server Sent Event
   tier: community
@@ -188,14 +202,6 @@
   versions:
     - "v0.1.10"
     - "v0.1.11"
-
-- module: github.com/grafana/xk6-tls
-  description: TLS certificates validation and inspection
-  tier: community
-  imports:
-    - k6/x/tls
-  versions:
-    - "v0.1.0"
 
 - module: github.com/tango-tango/xk6-msgpack
   description: k6 MessagePack extension

@@ -214,17 +214,6 @@
 
 # Community extensions
 
-- module: github.com/grafana/xk6-kubernetes
-  description: A k6 extension for interacting with Kubernetes clusters while testing.
-  tier: community
-  imports:
-    - k6/x/kubernetes
-  versions:
-    - v0.12.0
-    - v0.12.1
-    - v0.12.2
-    - v0.12.3
-
 - module: github.com/phymbert/xk6-sse
   description: Server Sent Event
   tier: community

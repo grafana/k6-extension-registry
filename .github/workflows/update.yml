@@ -85,7 +85,7 @@ jobs:
           fi
 
       - name: Setup gomplate
-        uses: jason-dour/action-setup-gomplate@4ff4ac60c383857fed6cba1409dfde6702f05921 # v1.2.0
+        uses: jason-dour/action-setup-gomplate@e64cd106656e17a2d10731484eb92c865d480e1e # v1.2.1
         env:
           GITHUB_TOKEN: ${{github.token}}
 
